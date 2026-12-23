@@ -14,7 +14,7 @@ const EventsData = {
     "From corporate meetings and team off-sites to intimate weddings and grand celebrations, The Blue Lake offers a versatile setting for every occasion. Surrounded by a refreshing resort atmosphere, our thoughtfully designed spaces provide the perfect backdrop for conferences, retreats, destination weddings, and social gatherings. ",
   link: {
     label: "Get in touch",
-    href: "/contact",
+    href: "/#contact",
   },
   image: {
     src: "/celebration/bluelake image 3.jpg.jpeg",

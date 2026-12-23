@@ -18,7 +18,7 @@ export function AccommodationCard({
 }: AccommodationCardProps) {
   const isImageRight = index % 2 !== 0;
   const roomTitle = room.title;
-  const { openBookingModal } = useBookingModal();
+  const { /* openBookingForm, */ openBookingModal } = useBookingModal();
 
   return (
     <div className="w-full max-w-7xl mx-auto my-6 lg:my-8 bg-white lg:bg-transparent border-2 border-[#0b2545] lg:border-none rounded-2xl lg:rounded-none overflow-hidden lg:overflow-visible shadow-sm lg:shadow-none grid grid-cols-1 lg:grid-cols-10 gap-0 lg:gap-6 items-stretch">
@@ -77,6 +77,9 @@ export function AccommodationCard({
         <div className="pt-3 w-full">
           <LinkButton
             fullWidth
+            // Booking form popup (backup): uncomment this and comment the line below to switch back
+            // onClick={() => openBookingForm(roomTitle)}
+            // Booking engine (letsbook.me)
             onClick={() => openBookingModal(roomTitle)}
             label={room.cta?.label || "Book Now"}
           />
