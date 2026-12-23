@@ -118,13 +118,19 @@ export function Hero({
     if (onSearch) {
       onSearch(payload);
     } else {
-      setStatus(
+      // Open the booking engine with the dates and guests filled in the hero form
+      window.open(
+        `https://letsbook.me/booking/bluelake?checkin=${checkIn}&checkout=${checkOut}&adults=${adults}&children=${children}`,
+        "_blank"
+      );
+      // Old behaviour: only showed a status message
+      /* setStatus(
         `Checking availability for ${
           adults + children
         } guest${adults + children !== 1 ? "s" : ""} · ${formatDate(
           checkIn,
         )} → ${formatDate(checkOut)}`,
-      );
+      ); */
     }
   }
 
